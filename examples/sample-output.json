@@ -1,0 +1,116 @@
+[
+  {
+    "id": 986686,
+    "slug": "importexporttools-ng",
+    "name": "ImportExportTools NG",
+    "type": "extension",
+    "url": "https://addons.thunderbird.net/en-US/thunderbird/addon/importexporttools-ng/",
+    "summary": "Adds tools to import/export messages and folders EML, MBOX, HTML PDF , Plaintext Support and CSV support with indexes and file naming.",
+    "description": "ImportExportTools NG adds import and export functions for messages, folders and profiles. Features: Menus: - Tools (most import and export functions including profiles) - Folders (most import and expo...",
+    "dailyUsers": 299813,
+    "rating": 4.15,
+    "ratingsCount": 255,
+    "reviewsCount": 255,
+    "categories": [
+      "folders-and-filters",
+      "importexport"
+    ],
+    "tags": [],
+    "version": "15.0.4",
+    "minThunderbird": "153.0",
+    "maxThunderbird": "162.*",
+    "created": "2019-07-15",
+    "lastUpdated": "2026-11-23",
+    "experimental": false,
+    "sourcePublic": true,
+    "requiresPayment": false,
+    "developers": [
+      "Christopher Leidigh"
+    ],
+    "developerUrl": "https://addons.thunderbird.net/en-US/thunderbird/user/cleidigh/",
+    "homepage": "https://github.com/thundernest/import-export-tools-ng",
+    "supportUrl": "https://github.com/thundernest/import-export-tools-ng",
+    "source": "top by users"
+  },
+  {
+    "id": 4631,
+    "slug": "provider-for-google-calendar",
+    "name": "Provider for Google Calendar",
+    "type": "extension",
+    "url": "https://addons.thunderbird.net/en-US/thunderbird/addon/provider-for-google-calendar/",
+    "summary": "Provider for Google Calendar connects Thunderbird with Google Calendar for full task sync, conference details, and scheduling support. It offers deeper integration than Thunderbird’s native support using Google’s official API.",
+    "description": "This extension provides a deeper integration of Google Calendar into Thunderbird. In addition to events, this add-on will show Google Tasks right within Thunderbird. There are some practical features ...",
+    "dailyUsers": 146853,
+    "rating": 3.48,
+    "ratingsCount": 1799,
+    "reviewsCount": 1799,
+    "categories": [
+      "miscellaneous"
+    ],
+    "tags": [
+      "calendar",
+      "google",
+      "sychronisation",
+      "thunderbird",
+      "гугл",
+      "календарь",
+      "синхронизация"
+    ],
+    "version": "128.5.13",
+    "minThunderbird": "128.0",
+    "maxThunderbird": "161.*",
+    "created": "2007-03-10",
+    "lastUpdated": "2026-11-03",
+    "experimental": false,
+    "sourcePublic": false,
+    "requiresPayment": false,
+    "developers": [
+      "Philipp Kewisch"
+    ],
+    "developerUrl": "https://addons.thunderbird.net/en-US/thunderbird/user/kewisch/",
+    "homepage": "https://github.com/kewisch/gdata-provider/wiki/FAQ",
+    "supportUrl": "https://github.com/kewisch/gdata-provider/discussions",
+    "source": "top by users"
+  },
+  {
+    "id": 711780,
+    "slug": "lookout-fix-version",
+    "name": "LookOut (fix version)",
+    "type": "extension",
+    "url": "https://addons.thunderbird.net/en-US/thunderbird/addon/lookout-fix-version/",
+    "summary": "LookOut decodes winmail.dat (TNEF encoded) files that may come from a misconfigured Microsoft Exchange server or Outlook user allowing access to the original attachments Support: Thunderbird",
+    "description": "Lookout (fix version) comes to the rescue when you receive emails from a misconfigured Microsoft Exchange server or Outlook user, resulting in a winmail.dat file instead of the expected attachments. T...",
+    "dailyUsers": 126933,
+    "rating": 4.23,
+    "ratingsCount": 120,
+    "reviewsCount": 120,
+    "categories": [
+      "downloading-and-file-management",
+      "photos-and-media",
+      "contacts",
+      "message-and-news-reading"
+    ],
+    "tags": [
+      "attachment decoding",
+      "exchange",
+      "tnef",
+      "winmaildat"
+    ],
+    "version": "7.5",
+    "minThunderbird": "140.0",
+    "maxThunderbird": "160.0",
+    "created": "2016-06-24",
+    "lastUpdated": "2026-11-19",
+    "experimental": false,
+    "sourcePublic": true,
+    "requiresPayment": false,
+    "developers": [
+      "Oleksandr",
+      "Dugite-Code"
+    ],
+    "developerUrl": "https://addons.thunderbird.net/en-US/thunderbird/user/senselius/",
+    "homepage": "https://github.com/TB-throwback/LookOut-fix-version/",
+    "supportUrl": "https://github.com/TB-throwback/LookOut-fix-version/issues",
+    "source": "top by users"
+  }
+]
